@@ -1,0 +1,4 @@
+Revision history for Sport-Events
+
+0.01    2026-12-12
+        - The skeleton: a city read from data, a shared region, a log synced before each answer, sessions, signed passes, gate scans and the checker.

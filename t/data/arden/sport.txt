@@ -1,0 +1,5 @@
+sport id=1 name=athletics
+event id=1 sport=1 name=100m
+event id=2 sport=1 name=400m
+event id=3 sport=1 name=long-jump
+event id=4 sport=1 name=javelin

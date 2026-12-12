@@ -1,0 +1,18 @@
+-- Arden, the fictional city of the skeleton
+city name=Arden day0=2027-07-20 tz=+0100
+
+zone id=1 name=field-of-play
+zone id=2 name=athlete-areas
+zone id=3 name=officials
+zone id=4 name=warm-up
+zone id=5 name=operations
+zone id=6 name=concourse
+
+venue id=1 name=Arden-Stadium changeover=3600 capacity=40000 x=420 y=310
+venue id=2 name=Arden-Pool changeover=2700 capacity=6000 x=180 y=140
+venue id=3 name=Elm-Training-Ground changeover=1800 capacity=500 x=640 y=120
+
+gate id=1 venue=1 zone=1 name=stadium-field
+gate id=2 venue=1 zone=2 name=stadium-athletes
+gate id=3 venue=2 zone=2 name=pool-athletes
+gate id=4 venue=3 zone=4 name=training-warm-up

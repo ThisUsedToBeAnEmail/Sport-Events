@@ -1,0 +1,29 @@
+-- twenty athletes
+person id=1 name=Ada-Okoro role=athlete sport=1
+person id=2 name=Ben-Achterberg role=athlete sport=1
+person id=3 name=Chen-Wei role=athlete sport=1
+person id=4 name=Dara-Singh role=athlete sport=1
+person id=5 name=Elif-Kaya role=athlete sport=1
+person id=6 name=Femi-Adeyemi role=athlete sport=1
+person id=7 name=Greta-Lind role=athlete sport=1
+person id=8 name=Hugo-Marin role=athlete sport=1
+person id=9 name=Ines-Duarte role=athlete sport=1
+person id=10 name=Jonas-Weber role=athlete sport=1
+person id=11 name=Keiko-Mori role=athlete sport=1
+person id=12 name=Lars-Holm role=athlete sport=1
+person id=13 name=Mina-Park role=athlete sport=1
+person id=14 name=Noor-Haddad role=athlete sport=1
+person id=15 name=Otto-Brandt role=athlete sport=1
+person id=16 name=Priya-Nair role=athlete sport=1
+person id=17 name=Quentin-Roy role=athlete sport=1
+person id=18 name=Rosa-Vidal role=athlete sport=1
+person id=19 name=Sven-Aalto role=athlete sport=1
+person id=20 name=Tara-Quinn role=athlete sport=1
+
+-- six officials
+person id=21 name=Uma-Castell role=official
+person id=22 name=Viktor-Dahl role=official
+person id=23 name=Wanda-Frost role=official
+person id=24 name=Xavier-Leroy role=official
+person id=25 name=Yusuf-Demir role=official
+person id=26 name=Zofia-Nowak role=official

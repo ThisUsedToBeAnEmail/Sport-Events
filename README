@@ -1,0 +1,59 @@
+Sport-Events
+
+Run a multi sport event: sessions at venues, signed passes and gate scans, with
+every change in a log.
+
+Sport::Events reads a city, its venues, zones and gates, its sports and its
+people from data files, so one build serves one sport at one venue or a full
+games. A session is scheduled at a venue, which holds one session at a time with
+its changeover time between them. Each person is issued a signed pass that lists
+the zones they may enter, and each entry is a scan at a gate. A gate opens for a
+pass that covers its zone and has not been cancelled, and a scan that arrives
+twice is counted once.
+
+Every change is written to a log and synced to disk before the call returns. The
+state sits in memory shared by every process that opens the same run directory,
+so several worker processes serve one event. Time is simulated: every call
+carries its own time and the clock of the machine is never read.
+
+The distribution also builds bin/sport-events-check, a program of its own that
+reads a log and the data and confirms that the rules held.
+
+
+INSTALLATION
+
+To install this module, run the following commands:
+
+	perl Makefile.PL
+	make
+	make test
+	make install
+
+The tests of the log's test marks and of a worker killed in the middle of a
+change run in a build made with the test hooks:
+
+	SE_TEST_HOOKS=1 perl Makefile.PL
+	make
+	make test
+
+The engine is tested from C, with the address and undefined behaviour
+sanitizers, by:
+
+	make ctest
+
+
+SUPPORT AND DOCUMENTATION
+
+After installing, you can find documentation for this module with the
+perldoc command.
+
+	perldoc Sport::Events
+
+
+LICENSE AND COPYRIGHT
+
+This software is Copyright (c) 2026 by LNATION.
+
+This is free software, licensed under:
+
+  The MIT License

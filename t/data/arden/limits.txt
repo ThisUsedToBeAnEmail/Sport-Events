@@ -1,0 +1,2 @@
+-- the size of each table the log fills
+limits sessions=64 passes=256 scans=4096
